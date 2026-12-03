@@ -51,7 +51,7 @@ const GGMaster = () => {
   const handleTelegramRedirect = async () => {
     setIsSending(true);
 
-    const message = `🔔 <b>Новый клиент!</b>\nКто-то нажал кнопку "Связаться с GG мастерами" на сайте и переходит в группу за услугами.\n<b>Будьте готовы!</b>\nМастера: @opium_sky / @kake_10`;
+    const message = `🔔 <b>Новый клиент!</b>\nКто-то нажал кнопку "Связаться с GG мастерами" на сайте и переходит в группу за услугами.\n<b>Будьте готовы!</b>\nМастера: @kka_07`;
 
     try {
       await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
